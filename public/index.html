@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pace to 2030</title>
 <meta name="description" content="A 3D globe of country progress on the 17 UN Sustainable Development Goals, with forecasts to 2030.">
-<meta property="og:title" content="Pace to 2030"><meta property="og:description" content="The UN set 17 goals for 2030. See which countries will make it."><meta property="og:image" content="/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Pace to 2030"><meta property="og:description" content="The UN set 17 goals for 2030. See which countries will make it."><meta property="og:image" content="https://pace-to-2030.vercel.app/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
@@ -26,6 +26,7 @@ svg text{font-family:inherit;font-size:13px;fill:var(--mut)}#tip{position:fixed;
 .a1,.a2{font-size:var(--e);top:calc(48% - var(--e)*1.27)}.a1{left:2.2vw;color:#e8e5dc}.a2{right:2.6vw;color:#762c36}.n1,.n2{color:#e8e5dc}.n3,.n4{color:#762c36}.n1,.n2,.n3,.n4{font-size:var(--f);bottom:calc(31% - var(--f)*.52)}.n1{right:calc(50% + var(--f)*.475);}.n2{right:calc(50% + .01em)}.n3{left:calc(50% + .01em)}.n4{left:calc(50% + var(--f)*.475)}
 #pd{position:absolute;left:50%;top:0;width:min(100vw,125vh);height:92%;margin-left:calc(min(100vw,125vh)/-2);pointer-events:none}.ft{filter:drop-shadow(0 14px 22px rgba(23,23,21,.3))}#hero nav{position:relative;z-index:5;padding:18px clamp(16px,3vw,32px) 0}#hero nav b{visibility:hidden}#hero nav button{font-weight:600}#hero nav{gap:28px;justify-content:flex-end}#hero nav button{text-underline-offset:6px;text-decoration-thickness:1px}
 .hb{position:absolute;z-index:5;left:clamp(16px,3vw,32px);right:clamp(16px,3vw,32px);bottom:20px;display:flex;justify-content:space-between;align-items:end;gap:20px}.hb p{color:#e8e5dc;font:400 23px/1.1 var(--ser);max-width:min(26ch,calc(50vw - var(--f)*.95 - 50px))}.hb button{background:var(--ox);color:var(--bone);border:0;font-weight:500;font-size:16px;padding:15px 24px;flex:none}.hb button:hover{background:var(--coal)}
+@media(min-width:761px) and (max-aspect-ratio:8/5){#hero{--f:min(41vw,45vh)}.hb p{font-size:20px;text-wrap:balance;max-width:min(44ch,calc(50vw - 56px))}}
 @media(max-width:760px){#hero nav button:nth-of-type(-n+2){color:#e8e5dc}#hero nav button:nth-of-type(3){margin-left:auto}#hero nav{gap:15px!important}#hero nav button{font-size:14px}#hero{--f:min(50vw,36vh);--e:min(29vw,17vh)}.hb p{font-size:19px;max-width:20ch!important}.a1,.a2{top:58px}#hero nav{gap:20px}#hero nav b{display:none}#hero nav{justify-content:flex-start}.hb button{padding:12px 14px;font-size:15px}}
 </style>
 <section id="hero"><div class="bk" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="lt" aria-hidden="true"></div>
